@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" class="still">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Attractions | Remington Inn, Little Rock</title>
+  <meta name="description" content="From family fun and history to outdoor adventures and live entertainment, Little Rock has something for everyone.">
+  <meta name="theme-color" content="#0b2740">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/ysabeau-office.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Motion is switched on only when the visitor allows it; "still" is the static layout.
+    (function (h) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      h.className = 'js';
+      try { if (!sessionStorage.getItem('seen')) { h.classList.add('first-visit'); sessionStorage.setItem('seen', '1'); } } catch (e) {}
+      setTimeout(function () { if (!h.classList.contains('gate-closing')) h.classList.add('gate-open'); }, 5000);
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="gate" aria-hidden="true"><i></i><i></i><img src="assets/img/logo.webp" alt="" width="654" height="298"></div>
+
+  <header class="head">
+    <a class="head__logo" href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home"></a>
+    <button class="head__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main" data-lenis-prevent>
+      <a class="nav-l" href="about.html">About Us</a>
+      <div class="has-mega">
+        <a class="nav-l" href="rooms.html">Rooms &amp; Suites</a><button class="mega__btn" type="button" aria-expanded="false" aria-controls="mega" aria-label="Room categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega" id="mega"><div class="mega__in"><div class="mega__cols"><div><a class="mega__cat" href="rooms.html?stay=couples">For two</a><ul><li><a href="rooms.html#king-studio" data-shot="0"><span>King Studio Suite</span></a></li><li><a href="rooms.html#signature-king" data-shot="1"><span>Signature King Suite</span></a></li><li><a href="rooms.html#jacuzzi-suite" data-shot="2"><span>Honeymoon Jacuzzi Suites</span></a></li><li><a href="rooms.html#honeymoon-den" data-shot="3"><span>Honeymoon Den</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=families">Families and groups</a><ul><li><a href="rooms.html#two-queens" data-shot="4"><span>Stylistic Two Queen Beds</span></a></li><li><a href="rooms.html#family-residence" data-shot="5"><span>Family Residence</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=long">Long stays</a><ul><li><a href="rooms.html#long-stay-studio" data-shot="6"><span>Long Stay King or 2 Beds Studio</span></a></li><li><a href="rooms.html#long-stay-three" data-shot="7"><span>Long Stay 3 Beds Suites</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=day">Short rest</a><ul><li><a href="rooms.html#day-use" data-shot="8"><span>Day Use Suite</span></a></li></ul></div></div><div class="mega__pic" aria-hidden="true"><div class="slide is-on"><img src="assets/img/king-barn-door-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/signature-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/jacuzzi-bed-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/two-queens-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/family-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/teal-two-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/cozy-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-lounge-800.webp" alt="" loading="lazy" width="800" height="600"></div></div></div></div>
+      </div>
+      <a class="nav-l" href="gallery.html">Gallery</a>
+      <a class="nav-l" href="amenities.html">Amenities</a>
+      <a class="nav-l" href="attractions.html" aria-current=page>Local Attractions</a>
+      <a class="nav-l" href="contact.html">Contact Us</a>
+      <a class="btn" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book Your Stay</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="top">
+      <div class="top__img"><img src="assets/img/a-capitol.webp" srcset="assets/img/a-capitol-800.webp 800w, assets/img/a-capitol.webp 1600w" sizes="100vw" width="1600" height="1200" alt="The domed Arkansas State Capitol and its gardens" fetchpriority=high decoding="async" data-hero></div>
+      <div class="top__copy"><h1>Places Worth Exploring</h1><p>Discover the places, experiences, and attractions that make Little Rock worth exploring, then return to Remington Inn and relax in comfort.</p></div>
+    </section>
+    <section class="section wrap"><div class="places">
+      <article class="place"><figure data-doors><img src="assets/img/a-market.webp" srcset="assets/img/a-market-800.webp 800w, assets/img/a-market.webp 1440w" sizes="(max-width: 760px) 100vw, 58vw" width="1440" height="668" alt="Red brick River Market buildings from above" loading=lazy decoding="async"></figure><h2>River Market District</h2><p>Shops, restaurants, galleries, live music, farmers markets and riverfront experiences. Experience the heart of Little Rock with vibrant shopping and entertainment.</p><a class="link" href="https://maps.app.goo.gl/i4j4qYXrrhJdFDxB9" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-capitol.webp" srcset="assets/img/a-capitol-800.webp 800w, assets/img/a-capitol.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" width="1600" height="1200" alt="The domed Arkansas State Capitol and its gardens" loading=lazy decoding="async"></figure><h2>Arkansas State Capitol</h2><p>Historic landmark with guided tours, beautiful architecture and rich Arkansas history. Step into Arkansas history and admire the beauty of this iconic landmark.</p><a class="link" href="https://maps.app.goo.gl/i2BzWi6KJmN1dk5r6" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-clinton.webp" srcset="assets/img/a-clinton-800.webp 800w, assets/img/a-clinton.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" width="1600" height="900" alt="The Clinton Presidential Center from the air" loading=lazy decoding="async"></figure><h2>Clinton Presidential Center</h2><p>Explore exhibits, presidential archives and the legacy of President Bill Clinton. Discover American history and the remarkable legacy of President Bill Clinton.</p><a class="link" href="https://maps.app.goo.gl/fBrZaEc3q4op93Vt" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-dickey.webp" srcset="assets/img/a-dickey-800.webp 800w, assets/img/a-dickey.webp 1280w" sizes="(max-width: 760px) 100vw, 58vw" width="1280" height="853" alt="Clock tower and gate of Dickey-Stephens Park" loading=lazy decoding="async"></figure><h2>Dickey-Stephens Park</h2><p>Home of the Arkansas Travelers. Enjoy exciting baseball in a family-friendly atmosphere. Catch the excitement of live baseball and enjoy a fun-filled day.</p><a class="link" href="https://maps.app.goo.gl/tV31f1Cj22nSAzSD6" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-simmons.webp" srcset="assets/img/a-simmons-800.webp 800w, assets/img/a-simmons.webp 1360w" sizes="(max-width: 760px) 100vw, 58vw" width="1360" height="1018" alt="Simmons Bank Arena under heavy cloud" loading=lazy decoding="async"></figure><h2>Simmons Bank Arena</h2><p>Top destination for concerts, sports, shows and live entertainment events. Enjoy unforgettable concerts, exciting sports and spectacular live entertainment.</p><a class="link" href="https://maps.app.goo.gl/QAn1SXDorQAdSBLd6" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-riverfront.webp" srcset="assets/img/a-riverfront-800.webp 660w, assets/img/a-riverfront.webp 660w" sizes="(max-width: 760px) 100vw, 58vw" width="660" height="440" alt="Riverfront Park with the downtown skyline behind" loading=lazy decoding="async"></figure><h2>Riverfront Park</h2><p>Beautiful riverfront park with trails, events, playgrounds and scenic river views. Relax, explore and enjoy beautiful outdoor moments along the scenic Arkansas River.</p><a class="link" href="https://maps.app.goo.gl/8heLTYApeDBGn2ag7" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-river-trail.webp" srcset="assets/img/a-river-trail-800.webp 800w, assets/img/a-river-trail.webp 1600w" sizes="(max-width: 760px) 100vw, 58vw" width="1600" height="1200" alt="The river trail curving over the water" loading=lazy decoding="async"></figure><h2>Arkansas River Trail</h2><p>Scenic trail along the Arkansas River perfect for biking, walking and outdoor activities. Explore scenic river views while biking, or enjoying the beauty of nature.</p><a class="link" href="https://maps.app.goo.gl/kwMHMiWFuWiQrasP6" target="_blank" rel="noopener">Learn more</a></article>
+      <article class="place"><figure data-doors><img src="assets/img/a-frida.webp" srcset="assets/img/a-frida-800.webp 800w, assets/img/a-frida.webp 864w" sizes="(max-width: 760px) 100vw, 58vw" width="864" height="648" alt="Painted Little Rock letters at Plaza Frida" loading=lazy decoding="async"></figure><h2>Plaza Frida</h2><p>Enjoy a welcoming space at Plaza Frida, offering a relaxed setting to gather, unwind, and enjoy time with family and friends in Little Rock.</p><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Plaza+Frida+Little+Rock+AR" target="_blank" rel="noopener">Learn more</a></article>
+    </div></section>
+    <section class="section section--sky wrap">
+      <div class="city__head"><h2>What Are You Looking For?</h2><p>From family fun and history to outdoor adventures and live entertainment, Little Rock has something for everyone.</p></div>
+      <div class="kinds"><div><h3>Family Fun</h3><ul><li>Little Rock Zoo</li><li>River Market</li><li>Riverfront Park</li><li>Family Activities</li></ul></div><div><h3>Heritage Sites</h3><ul><li>State Capitol</li><li>Clinton Center</li><li>Central High</li><li>Historic Museums</li></ul></div><div><h3>Entertainment</h3><ul><li>Simmons Arena</li><li>River Market</li><li>Live Music</li><li>Nightlife Shows</li></ul></div><div><h3>Sports</h3><ul><li>Dickey-Stephens</li><li>Simmons Arena</li><li>Local Sports</li><li>Sports Events</li></ul></div><div><h3>Outdoors</h3><ul><li>Arkansas Trail</li><li>Riverfront Park</li><li>Hiking Trails</li><li>Scenic Views</li></ul></div></div>
+    </section>
+    <section class="section wrap split">
+      <figure data-doors><img src="assets/img/warm-king.webp" srcset="assets/img/warm-king-800.webp 800w, assets/img/warm-king.webp 1448w" sizes="(max-width: 980px) 100vw, 50vw" width="1448" height="1086" alt="Bed, sofa and gold rimmed table by lamplight" loading=lazy decoding="async"></figure>
+      <div><h2>Explore All Day. Relax All Night.</h2><p>After a day of exploring Little Rock, enjoy comfortable accommodations and amenities designed for a relaxing stay.</p>
+        <ul class="ticks"><li>Free Wi-Fi</li><li>Exterior Lighting</li><li>Free Parking</li><li>24-Hour Front Desk</li><li>Air Conditioning</li></ul><a class="btn btn--navy" href="amenities.html">View Amenities</a></div>
+    </section>
+    <section class="leave" id="book">
+      <div class="leave__stage">
+        <form class="leave__form" data-book-form>
+          <div class="leave__pitch"><h2>Your Comfortable Stay Awaits</h2><p>Stay close to local attractions, restaurants, shopping, entertainment, and other destinations throughout Little Rock, Arkansas.</p></div>
+          <p class="say">We arrive <input type="date" name="checkin" aria-label="Check-in date" required> and leave <span class="nb"><input type="date" name="checkout" aria-label="Check-out date" required>.</span> That’s <select name="adults" aria-label="Adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select> <span data-one="adults" data-s="adult" data-p="adults">adults</span> and <select name="children" aria-label="Children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select> <span data-one="children" data-s="child" data-p="children">children</span>.</p>
+          <div class="leave__act"><button class="btn">Check availability</button><a class="link" href="tel:+15018010188">+1 (501) 801-0188</a></div>
+          <ul class="promise"><li>Quick &amp; easy reservation in just a few clicks</li><li>Secure payment with instant confirmation</li><li>Best rates guaranteed for every booking</li><li>Dedicated support team available 24/7</li></ul>
+        </form>
+        <div class="leaf leaf--l" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>We can’t wait</span></div>
+        <div class="leaf leaf--r" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>to welcome you</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__grid">
+      <div><a href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home" loading="lazy"></a>
+        <p>Comfortable stays, convenient amenities, and a welcoming atmosphere. Make yourself at home at Remington Inn &amp; Extended Stay.</p></div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul></div>
+      <div><h2>Discover</h2><ul><li><a href="attractions.html">Local Attractions</a></li></ul>
+        <h2>Policies</h2><ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul></div>
+      <div><h2>Contact</h2><address>
+        <a href="https://maps.app.goo.gl/3tkic1zHXpQXLDLy9" target="_blank" rel="noopener">2401 W 65th Street, Little Rock, Arkansas 72209, USA</a>
+        <a href="tel:+15018010188">+1 (501) 801-0188</a>
+        <a href="mailto:info@remingtoninn.com">info@remingtoninn.com</a>
+      </address></div>
+    </div>
+    <p class="foot__end">© 2026 Remington Inn &amp; Extended Stay. All Rights Reserved.</p>
+  </footer>
+
+  <aside class="float" aria-label="Contact and booking">
+    <a href="tel:+15018010188" aria-label="Call the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><span aria-hidden="true">Call</span></a>
+    <a href="mailto:info@remingtoninn.com?subject=Booking%20enquiry" aria-label="Email the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><span aria-hidden="true">Email</span></a>
+    <a class="float__book" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener" aria-label="Book now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><span aria-hidden="true">Book now</span></a>
+  </aside>
+
+  <dialog class="ways" aria-labelledby="ways-title" data-lenis-prevent>
+    <button class="ways__close" type="button">Close</button>
+    <h2 id="ways-title">How would you like to book?</h2>
+    <p class="ways__stay" hidden></p>
+    <ul>
+      <li><a data-way="call" href="tel:+15018010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><strong>Call the hotel directly</strong><span>+1 (501) 801-0188, open 24 hours</span></a></li>
+      <li><a data-way="email" href="mailto:info@remingtoninn.com?subject=Booking%20enquiry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><strong>Enquire via email</strong><span>info@remingtoninn.com</span></a></li>
+      <li><a data-way="online" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><strong>Book via LetsBook</strong><span>Live availability, reserve online</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" class="still">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rooms &amp; Suites | Remington Inn, Little Rock</title>
+  <meta name="description" content="Nine rooms and suites in Little Rock: king studios, two queen rooms, jacuzzi suites, long stay studios with kitchenettes and a two bedroom family residence.">
+  <meta name="theme-color" content="#0b2740">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/ysabeau-office.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Motion is switched on only when the visitor allows it; "still" is the static layout.
+    (function (h) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      h.className = 'js';
+      try { if (!sessionStorage.getItem('seen')) { h.classList.add('first-visit'); sessionStorage.setItem('seen', '1'); } } catch (e) {}
+      setTimeout(function () { if (!h.classList.contains('gate-closing')) h.classList.add('gate-open'); }, 5000);
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="gate" aria-hidden="true"><i></i><i></i><img src="assets/img/logo.webp" alt="" width="654" height="298"></div>
+
+  <header class="head">
+    <a class="head__logo" href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home"></a>
+    <button class="head__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main" data-lenis-prevent>
+      <a class="nav-l" href="about.html">About Us</a>
+      <div class="has-mega">
+        <a class="nav-l" href="rooms.html" aria-current=page>Rooms &amp; Suites</a><button class="mega__btn" type="button" aria-expanded="false" aria-controls="mega" aria-label="Room categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega" id="mega"><div class="mega__in"><div class="mega__cols"><div><a class="mega__cat" href="rooms.html?stay=couples">For two</a><ul><li><a href="rooms.html#king-studio" data-shot="0"><span>King Studio Suite</span></a></li><li><a href="rooms.html#signature-king" data-shot="1"><span>Signature King Suite</span></a></li><li><a href="rooms.html#jacuzzi-suite" data-shot="2"><span>Honeymoon Jacuzzi Suites</span></a></li><li><a href="rooms.html#honeymoon-den" data-shot="3"><span>Honeymoon Den</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=families">Families and groups</a><ul><li><a href="rooms.html#two-queens" data-shot="4"><span>Stylistic Two Queen Beds</span></a></li><li><a href="rooms.html#family-residence" data-shot="5"><span>Family Residence</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=long">Long stays</a><ul><li><a href="rooms.html#long-stay-studio" data-shot="6"><span>Long Stay King or 2 Beds Studio</span></a></li><li><a href="rooms.html#long-stay-three" data-shot="7"><span>Long Stay 3 Beds Suites</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=day">Short rest</a><ul><li><a href="rooms.html#day-use" data-shot="8"><span>Day Use Suite</span></a></li></ul></div></div><div class="mega__pic" aria-hidden="true"><div class="slide is-on"><img src="assets/img/king-barn-door-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/signature-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/jacuzzi-bed-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/two-queens-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/family-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/teal-two-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/cozy-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-lounge-800.webp" alt="" loading="lazy" width="800" height="600"></div></div></div></div>
+      </div>
+      <a class="nav-l" href="gallery.html">Gallery</a>
+      <a class="nav-l" href="amenities.html">Amenities</a>
+      <a class="nav-l" href="attractions.html">Local Attractions</a>
+      <a class="nav-l" href="contact.html">Contact Us</a>
+      <a class="btn" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book Your Stay</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="top">
+      <div class="top__img"><img src="assets/img/teal-king.webp" srcset="assets/img/teal-king-800.webp 800w, assets/img/teal-king.webp 1448w" sizes="100vw" width="1448" height="1086" alt="Bed against a teal wall with a sofa and ottomans" fetchpriority=high decoding="async" data-hero></div>
+      <div class="top__copy"><h1>Comfortable Spaces For Every Stay</h1><p>At Remington Inn, we offer a selection of room and suite options to fit different travel needs. Whether you are traveling alone, as a couple, with family, or with friends, choose the accommodation that works best for your visit.</p></div>
+    </section>
+    <section class="wrap" aria-label="All rooms">
+      <div class="filters" role="group" aria-label="Filter rooms"><button type="button" data-f="all" aria-pressed="true">All rooms</button><button type="button" data-f="couples" aria-pressed="false">For two</button><button type="button" data-f="families" aria-pressed="false">Families and groups</button><button type="button" data-f="long" aria-pressed="false">Long stays</button><button type="button" data-f="day" aria-pressed="false">Short rest</button></div>
+      <article class="room" id="king-studio" data-tags="couples">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/king-barn-door.webp" srcset="assets/img/king-barn-door-800.webp 800w, assets/img/king-barn-door.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" width="1600" height="900" alt="King bed facing a pine barn door that slides open to the vanity" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/king-morning.webp" srcset="assets/img/king-morning-800.webp 800w, assets/img/king-morning.webp 1536w" sizes="(max-width: 980px) 100vw, 60vw" width="1536" height="1024" alt="King bed in morning light with the door open to the car park" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/vanity-barn-door.webp" srcset="assets/img/vanity-barn-door-800.webp 800w, assets/img/vanity-barn-door.webp 1600w" sizes="(max-width: 980px) 100vw, 60vw" width="1600" height="900" alt="Pine barn door beside a white vanity and gold mirror" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of King Studio Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of King Studio Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>King Studio Suite</h2><p>Comfortable and inviting room featuring a king-size bed and convenient amenities for a relaxing stay.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>King-size bed</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="King Studio Suite" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="signature-king" data-tags="couples">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/signature-king.webp" srcset="assets/img/signature-king-800.webp 800w, assets/img/signature-king.webp 1536w" sizes="(max-width: 980px) 100vw, 60vw" width="1536" height="1024" alt="King bed with a carved headboard, armchair and glass table" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/signature-king-door.webp" srcset="assets/img/signature-king-door-800.webp 800w, assets/img/signature-king-door.webp 1466w" sizes="(max-width: 980px) 100vw, 60vw" width="1466" height="1024" alt="King bed with a bench at its foot and the door open to the garden" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/bath-gold.webp" srcset="assets/img/bath-gold-800.webp 800w, assets/img/bath-gold.webp 1536w" sizes="(max-width: 980px) 100vw, 60vw" width="1536" height="1024" alt="Bathroom with gold mirror and glass shower" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Signature King Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Signature King Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Signature King Suite</h2><p>Enjoy a comfortable stay with a king-size bed, spacious setting, and convenient in-room amenities.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>King-size bed</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Signature King Suite" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="two-queens" data-tags="families">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/two-queens.webp" srcset="assets/img/two-queens-800.webp 800w, assets/img/two-queens.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds with padded headboards beside a bright window" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/two-queens-evening.webp" srcset="assets/img/two-queens-evening-800.webp 800w, assets/img/two-queens-evening.webp 1536w" sizes="(max-width: 980px) 100vw, 60vw" width="1536" height="1024" alt="Two beds by lamplight with a white barn door" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Stylistic Two Queen Beds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Stylistic Two Queen Beds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Stylistic Two Queen Beds</h2><p>A comfortable choice for families or friends, featuring two double beds and essential in-room amenities.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2 - 4</dd></div><div><dt>Beds</dt><dd>Two double beds</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Stylistic Two Queen Beds" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="jacuzzi-suite" data-tags="couples">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/jacuzzi-bed.webp" srcset="assets/img/jacuzzi-bed-800.webp 800w, assets/img/jacuzzi-bed.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Queen bed under blue cove lighting" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/jacuzzi-tub.webp" srcset="assets/img/jacuzzi-tub-800.webp 800w, assets/img/jacuzzi-tub.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Corner jetted tub tiled in stone with rolled towels" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/jacuzzi-lounge.webp" srcset="assets/img/jacuzzi-lounge-800.webp 800w, assets/img/jacuzzi-lounge.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Sofa and armchair under blue cove lighting" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Honeymoon Jacuzzi Suites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Honeymoon Jacuzzi Suites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Honeymoon Jacuzzi Suites</h2><p>Relax and unwind in a spacious suite featuring a king-size bed, jetted tub, and convenient amenities.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>King-size bed</dd></div><div><dt>Size</dt><dd>314 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Honeymoon Jacuzzi Suites" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="honeymoon-den" data-tags="couples">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/den.webp" srcset="assets/img/den-800.webp 800w, assets/img/den.webp 1501w" sizes="(max-width: 980px) 100vw, 60vw" width="1501" height="1048" alt="Low bed lit from beneath in a dark walled room" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/den-lounge.webp" srcset="assets/img/den-lounge-800.webp 800w, assets/img/den-lounge.webp 1501w" sizes="(max-width: 980px) 100vw, 60vw" width="1501" height="1048" alt="Two grey armchairs and a glass table against a slate wall" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Honeymoon Den"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Honeymoon Den"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Honeymoon Den</h2><p>A romantic and private setting featuring a queen bed, comfortable amenities, and a memorable atmosphere for couples.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>1 Queen bed</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Honeymoon Den" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="day-use" data-tags="couples day">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/den-lounge.webp" srcset="assets/img/den-lounge-800.webp 800w, assets/img/den-lounge.webp 1501w" sizes="(max-width: 980px) 100vw, 60vw" width="1501" height="1048" alt="Two grey armchairs and a glass table against a slate wall" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/den.webp" srcset="assets/img/den-800.webp 800w, assets/img/den.webp 1501w" sizes="(max-width: 980px) 100vw, 60vw" width="1501" height="1048" alt="Low bed lit from beneath in a dark walled room" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Day Use Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Day Use Suite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Day Use Suite</h2><p>Enjoy a convenient 6-hour time block with comfortable accommodations and essential in-room amenities. Time window from 8 AM to 2 AM.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>1 Queen bed</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Microwave, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Day Use Suite" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="long-stay-studio" data-tags="families long">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/teal-two-beds.webp" srcset="assets/img/teal-two-beds-800.webp 800w, assets/img/teal-two-beds.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds against a teal wall with a patterned armchair" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/teal-two-beds-side.webp" srcset="assets/img/teal-two-beds-side-800.webp 800w, assets/img/teal-two-beds-side.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds and a desk with the vanity behind a barn door" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/teal-balcony.webp" srcset="assets/img/teal-balcony-800.webp 800w, assets/img/teal-balcony.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds with the balcony door open" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Long Stay King or 2 Beds Studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Long Stay King or 2 Beds Studio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Long Stay King or 2 Beds Studio</h2><p>A comfortable extended-stay option featuring two double beds and a convenient kitchenette for added flexibility.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2 - 4</dd></div><div><dt>Beds</dt><dd>2 double beds</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Kitchenette, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Long Stay King or 2 Beds Studio" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="long-stay-three" data-tags="long">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/cozy-king.webp" srcset="assets/img/cozy-king-800.webp 800w, assets/img/cozy-king.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Bed with a red headboard, sofa and balcony door" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/three-beds.webp" srcset="assets/img/three-beds-800.webp 800w, assets/img/three-beds.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Bed in the foreground with a second bed and barn door behind" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Long Stay 3 Beds Suites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Long Stay 3 Beds Suites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Long Stay 3 Beds Suites</h2><p>A comfortable extended-stay room with a king-size bed and kitchenette, offering added convenience and comfort for longer stays.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>2</dd></div><div><dt>Beds</dt><dd>King-size bed</dd></div><div><dt>Size</dt><dd>278 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Kitchenette, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Long Stay 3 Beds Suites" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+      <article class="room" id="family-residence" data-tags="families long">
+        <div class="room__pics"><div class="slide is-on"><img src="assets/img/family-beds.webp" srcset="assets/img/family-beds-800.webp 800w, assets/img/family-beds.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds facing a cherry wood television cabinet" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/family-tv.webp" srcset="assets/img/family-tv-800.webp 800w, assets/img/family-tv.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two beds, a full height refrigerator and a television cabinet" loading=lazy decoding="async"></div><div class="slide"><img src="assets/img/family-connected.webp" srcset="assets/img/family-connected-800.webp 800w, assets/img/family-connected.webp 1448w" sizes="(max-width: 980px) 100vw, 60vw" width="1448" height="1086" alt="Two connecting bedrooms seen through an open doorway" loading=lazy decoding="async"></div>
+          <div class="room__nav"><button type="button" data-prev aria-label="Previous photo of Family Residence"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photo of Family Residence"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div>
+        </div>
+        <div class="room__text">
+          <div><h2>Family Residence</h2><p>A spacious apartment featuring two bedrooms, multiple beds, and a full kitchen for comfortable extended stays.</p></div>
+          <div>
+            <dl class="spec"><div><dt>Guests</dt><dd>3 - 6</dd></div><div><dt>Beds</dt><dd>1 King + 2 Double beds</dd></div><div><dt>Size</dt><dd>557 sq ft</dd></div><div><dt>Amenities</dt><dd><span class="nb">Free Wi-Fi</span>, Refrigerator, Air conditioning, Television, Full kitchen, Private bathroom</dd></div></dl>
+          </div>
+          <div class="room__act"><a class="btn btn--navy" data-book data-room="Family Residence" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book now</a></div>
+        </div>
+      </article>
+    </section>
+    <section class="section section--flush wrap">
+      <h2 class="reasons__head" data-rail><span>Relax. Recharge. </span><span>Enjoy Every Moment.</span></h2>
+      <div class="reasons"><div><h3>Comfortable Beds</h3><p>Rest easy with soft bedding and quality mattresses.</p></div><div><h3>Modern Amenities</h3><p>Enjoy the essentials that make your stay easy and enjoyable.</p></div><div><h3>Thoughtful Details</h3><p>From clean spaces to friendly service, we care about your stay.</p></div></div>
+    </section>
+    <section class="leave" id="book">
+      <div class="leave__stage">
+        <form class="leave__form" data-book-form>
+          <div class="leave__pitch"><h2>Ready to Find Your Perfect Stay?</h2><p>Book Your Stay at Remington Inn Today and enjoy comfort, convenience and Friendly Hospitality.</p></div>
+          <p class="say">We arrive <input type="date" name="checkin" aria-label="Check-in date" required> and leave <span class="nb"><input type="date" name="checkout" aria-label="Check-out date" required>.</span> That’s <select name="adults" aria-label="Adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select> <span data-one="adults" data-s="adult" data-p="adults">adults</span> and <select name="children" aria-label="Children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select> <span data-one="children" data-s="child" data-p="children">children</span>.</p>
+          <div class="leave__act"><button class="btn">Check availability</button><a class="link" href="tel:+15018010188">+1 (501) 801-0188</a></div>
+          <ul class="promise"><li>Quick &amp; easy reservation in just a few clicks</li><li>Secure payment with instant confirmation</li><li>Best rates guaranteed for every booking</li><li>Dedicated support team available 24/7</li></ul>
+        </form>
+        <div class="leaf leaf--l" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>We can’t wait</span></div>
+        <div class="leaf leaf--r" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>to welcome you</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__grid">
+      <div><a href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home" loading="lazy"></a>
+        <p>Comfortable stays, convenient amenities, and a welcoming atmosphere. Make yourself at home at Remington Inn &amp; Extended Stay.</p></div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul></div>
+      <div><h2>Discover</h2><ul><li><a href="attractions.html">Local Attractions</a></li></ul>
+        <h2>Policies</h2><ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul></div>
+      <div><h2>Contact</h2><address>
+        <a href="https://maps.app.goo.gl/3tkic1zHXpQXLDLy9" target="_blank" rel="noopener">2401 W 65th Street, Little Rock, Arkansas 72209, USA</a>
+        <a href="tel:+15018010188">+1 (501) 801-0188</a>
+        <a href="mailto:info@remingtoninn.com">info@remingtoninn.com</a>
+      </address></div>
+    </div>
+    <p class="foot__end">© 2026 Remington Inn &amp; Extended Stay. All Rights Reserved.</p>
+  </footer>
+
+  <aside class="float" aria-label="Contact and booking">
+    <a href="tel:+15018010188" aria-label="Call the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><span aria-hidden="true">Call</span></a>
+    <a href="mailto:info@remingtoninn.com?subject=Booking%20enquiry" aria-label="Email the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><span aria-hidden="true">Email</span></a>
+    <a class="float__book" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener" aria-label="Book now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><span aria-hidden="true">Book now</span></a>
+  </aside>
+
+  <dialog class="ways" aria-labelledby="ways-title" data-lenis-prevent>
+    <button class="ways__close" type="button">Close</button>
+    <h2 id="ways-title">How would you like to book?</h2>
+    <p class="ways__stay" hidden></p>
+    <ul>
+      <li><a data-way="call" href="tel:+15018010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><strong>Call the hotel directly</strong><span>+1 (501) 801-0188, open 24 hours</span></a></li>
+      <li><a data-way="email" href="mailto:info@remingtoninn.com?subject=Booking%20enquiry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><strong>Enquire via email</strong><span>info@remingtoninn.com</span></a></li>
+      <li><a data-way="online" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><strong>Book via LetsBook</strong><span>Live availability, reserve online</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

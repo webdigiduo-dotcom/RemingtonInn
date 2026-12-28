@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="still">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Remington Inn, Little Rock</title>
+  <meta name="description" content="Photographs of the rooms, bathrooms, garden and lobby at Remington Inn &amp; Extended Stay in Little Rock, Arkansas.">
+  <meta name="theme-color" content="#0b2740">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/ysabeau-office.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Motion is switched on only when the visitor allows it; "still" is the static layout.
+    (function (h) {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      h.className = 'js';
+      try { if (!sessionStorage.getItem('seen')) { h.classList.add('first-visit'); sessionStorage.setItem('seen', '1'); } } catch (e) {}
+      setTimeout(function () { if (!h.classList.contains('gate-closing')) h.classList.add('gate-open'); }, 5000);
+    })(document.documentElement);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="gate" aria-hidden="true"><i></i><i></i><img src="assets/img/logo.webp" alt="" width="654" height="298"></div>
+
+  <header class="head">
+    <a class="head__logo" href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home"></a>
+    <button class="head__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main" data-lenis-prevent>
+      <a class="nav-l" href="about.html">About Us</a>
+      <div class="has-mega">
+        <a class="nav-l" href="rooms.html">Rooms &amp; Suites</a><button class="mega__btn" type="button" aria-expanded="false" aria-controls="mega" aria-label="Room categories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="mega" id="mega"><div class="mega__in"><div class="mega__cols"><div><a class="mega__cat" href="rooms.html?stay=couples">For two</a><ul><li><a href="rooms.html#king-studio" data-shot="0"><span>King Studio Suite</span></a></li><li><a href="rooms.html#signature-king" data-shot="1"><span>Signature King Suite</span></a></li><li><a href="rooms.html#jacuzzi-suite" data-shot="2"><span>Honeymoon Jacuzzi Suites</span></a></li><li><a href="rooms.html#honeymoon-den" data-shot="3"><span>Honeymoon Den</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=families">Families and groups</a><ul><li><a href="rooms.html#two-queens" data-shot="4"><span>Stylistic Two Queen Beds</span></a></li><li><a href="rooms.html#family-residence" data-shot="5"><span>Family Residence</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=long">Long stays</a><ul><li><a href="rooms.html#long-stay-studio" data-shot="6"><span>Long Stay King or 2 Beds Studio</span></a></li><li><a href="rooms.html#long-stay-three" data-shot="7"><span>Long Stay 3 Beds Suites</span></a></li></ul></div><div><a class="mega__cat" href="rooms.html?stay=day">Short rest</a><ul><li><a href="rooms.html#day-use" data-shot="8"><span>Day Use Suite</span></a></li></ul></div></div><div class="mega__pic" aria-hidden="true"><div class="slide is-on"><img src="assets/img/king-barn-door-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/signature-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/jacuzzi-bed-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/two-queens-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/family-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/teal-two-beds-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/cozy-king-800.webp" alt="" loading="lazy" width="800" height="600"></div><div class="slide"><img src="assets/img/den-lounge-800.webp" alt="" loading="lazy" width="800" height="600"></div></div></div></div>
+      </div>
+      <a class="nav-l" href="gallery.html" aria-current=page>Gallery</a>
+      <a class="nav-l" href="amenities.html">Amenities</a>
+      <a class="nav-l" href="attractions.html">Local Attractions</a>
+      <a class="nav-l" href="contact.html">Contact Us</a>
+      <a class="btn" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener">Book Your Stay</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="top">
+      <div class="top__img"><img src="assets/img/courtyard-balcony.webp" srcset="assets/img/courtyard-balcony-800.webp 800w, assets/img/courtyard-balcony.webp 1448w" sizes="100vw" width="1448" height="1086" alt="Courtyard seen from an upstairs balcony" fetchpriority=high decoding="async" data-hero></div>
+      <div class="top__copy"><h1>Gallery</h1><p>What you see is just the beginning. Explore our rooms, suites, amenities, and property, then make your next Little Rock stay comfortable and convenient.</p></div>
+    </section>
+    <section class="wrap" aria-label="Photographs">
+      <div class="filters" role="group" aria-label="Filter photographs"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="rooms" aria-pressed="false">Rooms</button><button type="button" data-f="baths" aria-pressed="false">Bathroom</button><button type="button" data-f="outside" aria-pressed="false">Outside View</button><button type="button" data-f="lobby" aria-pressed="false">Front Desk</button></div>
+      <div class="shots">
+        <button type="button" data-tags="rooms" data-full="assets/img/king-barn-door.webp"><img src="assets/img/king-barn-door.webp" srcset="assets/img/king-barn-door-800.webp 800w, assets/img/king-barn-door.webp 1600w" sizes="(max-width: 760px) 50vw, 33vw" width="1600" height="900" alt="King bed facing a pine barn door that slides open to the vanity" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/teal-king.webp"><img src="assets/img/teal-king.webp" srcset="assets/img/teal-king-800.webp 800w, assets/img/teal-king.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Bed against a teal wall with a sofa and ottomans" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/jacuzzi-tub.webp"><img src="assets/img/jacuzzi-tub.webp" srcset="assets/img/jacuzzi-tub-800.webp 800w, assets/img/jacuzzi-tub.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Corner jetted tub tiled in stone with rolled towels" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/golden-hour.webp"><img src="assets/img/golden-hour.webp" srcset="assets/img/golden-hour-800.webp 800w, assets/img/golden-hour.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="The hotel entrance and sign at golden hour" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/gazebo.webp"><img src="assets/img/gazebo.webp" srcset="assets/img/gazebo-800.webp 800w, assets/img/gazebo.webp 1516w" sizes="(max-width: 760px) 50vw, 33vw" width="1516" height="1038" alt="Timber gazebo with sofas, dining table and hanging flowers" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="lobby" data-full="assets/img/lobby.webp"><img src="assets/img/lobby.webp" srcset="assets/img/lobby-800.webp 800w, assets/img/lobby.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Lobby with armchair, plants and a patterned tile floor" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/signature-king.webp"><img src="assets/img/signature-king.webp" srcset="assets/img/signature-king-800.webp 800w, assets/img/signature-king.webp 1536w" sizes="(max-width: 760px) 50vw, 33vw" width="1536" height="1024" alt="King bed with a carved headboard, armchair and glass table" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/two-queens.webp"><img src="assets/img/two-queens.webp" srcset="assets/img/two-queens-800.webp 800w, assets/img/two-queens.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Two beds with padded headboards beside a bright window" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/bath-gold.webp"><img src="assets/img/bath-gold.webp" srcset="assets/img/bath-gold-800.webp 800w, assets/img/bath-gold.webp 1536w" sizes="(max-width: 760px) 50vw, 33vw" width="1536" height="1024" alt="Bathroom with gold mirror and glass shower" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/geese.webp"><img src="assets/img/geese.webp" srcset="assets/img/geese-800.webp 800w, assets/img/geese.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Three goose statues in the garden bed by the entrance" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/courtyard-balcony.webp"><img src="assets/img/courtyard-balcony.webp" srcset="assets/img/courtyard-balcony-800.webp 800w, assets/img/courtyard-balcony.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Courtyard seen from an upstairs balcony" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="lobby" data-full="assets/img/pendants.webp"><img src="assets/img/pendants.webp" srcset="assets/img/pendants-800.webp 800w, assets/img/pendants.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Glass pendant lights above the front desk" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/blue-king.webp"><img src="assets/img/blue-king.webp" srcset="assets/img/blue-king-800.webp 800w, assets/img/blue-king.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Bed and dark armchairs against a deep blue wall" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/den.webp"><img src="assets/img/den.webp" srcset="assets/img/den-800.webp 800w, assets/img/den.webp 1501w" sizes="(max-width: 760px) 50vw, 33vw" width="1501" height="1048" alt="Low bed lit from beneath in a dark walled room" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/vanity-barn-door.webp"><img src="assets/img/vanity-barn-door.webp" srcset="assets/img/vanity-barn-door-800.webp 800w, assets/img/vanity-barn-door.webp 1600w" sizes="(max-width: 760px) 50vw, 33vw" width="1600" height="900" alt="Pine barn door beside a white vanity and gold mirror" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/porte-cochere.webp"><img src="assets/img/porte-cochere.webp" srcset="assets/img/porte-cochere-800.webp 800w, assets/img/porte-cochere.webp 1600w" sizes="(max-width: 760px) 50vw, 33vw" width="1600" height="900" alt="Covered brick driveway at the hotel entrance" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/check-in-door.webp"><img src="assets/img/check-in-door.webp" srcset="assets/img/check-in-door-800.webp 800w, assets/img/check-in-door.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Check in door framed by palms and flowers" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="lobby" data-full="assets/img/reception.webp"><img src="assets/img/reception.webp" srcset="assets/img/reception-800.webp 800w, assets/img/reception.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Front desk with fresh flowers on a wooden table" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/teal-balcony.webp"><img src="assets/img/teal-balcony.webp" srcset="assets/img/teal-balcony-800.webp 800w, assets/img/teal-balcony.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Two beds with the balcony door open" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/warm-king.webp"><img src="assets/img/warm-king.webp" srcset="assets/img/warm-king-800.webp 800w, assets/img/warm-king.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Bed, sofa and gold rimmed table by lamplight" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/bath-shower.webp"><img src="assets/img/bath-shower.webp" srcset="assets/img/bath-shower-800.webp 800w, assets/img/bath-shower.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Bathroom with sliding glass shower door" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/goose-bed.webp"><img src="assets/img/goose-bed.webp" srcset="assets/img/goose-bed-800.webp 800w, assets/img/goose-bed.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Raised flower bed beside the gazebo and grill" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/picnic-lawn.webp"><img src="assets/img/picnic-lawn.webp" srcset="assets/img/picnic-lawn-800.webp 800w, assets/img/picnic-lawn.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Picnic tables on the lawn under tall pines" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="lobby" data-full="assets/img/front-desk.webp"><img src="assets/img/front-desk.webp" srcset="assets/img/front-desk-800.webp 800w, assets/img/front-desk.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Front desk attendant at work" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/jacuzzi-bed.webp"><img src="assets/img/jacuzzi-bed.webp" srcset="assets/img/jacuzzi-bed-800.webp 800w, assets/img/jacuzzi-bed.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Queen bed under blue cove lighting" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/cozy-king.webp"><img src="assets/img/cozy-king.webp" srcset="assets/img/cozy-king-800.webp 800w, assets/img/cozy-king.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Bed with a red headboard, sofa and balcony door" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/vanity-fridge.webp"><img src="assets/img/vanity-fridge.webp" srcset="assets/img/vanity-fridge-800.webp 800w, assets/img/vanity-fridge.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Vanity with gold framed mirror and steel refrigerator" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/gazebo-lawn.webp"><img src="assets/img/gazebo-lawn.webp" srcset="assets/img/gazebo-lawn-800.webp 800w, assets/img/gazebo-lawn.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Gazebos and picnic tables seen over a flower box" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/front-view.webp"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="(max-width: 760px) 50vw, 33vw" width="1600" height="903" alt="The yellow stucco front of the hotel" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/two-queens-evening.webp"><img src="assets/img/two-queens-evening.webp" srcset="assets/img/two-queens-evening-800.webp 800w, assets/img/two-queens-evening.webp 1536w" sizes="(max-width: 760px) 50vw, 33vw" width="1536" height="1024" alt="Two beds by lamplight with a white barn door" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/family-tv.webp"><img src="assets/img/family-tv.webp" srcset="assets/img/family-tv-800.webp 800w, assets/img/family-tv.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Two beds, a full height refrigerator and a television cabinet" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/bath-beige.webp"><img src="assets/img/bath-beige.webp" srcset="assets/img/bath-beige-800.webp 800w, assets/img/bath-beige.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Vanity and walk in shower in warm beige" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="outside" data-full="assets/img/wing.webp"><img src="assets/img/wing.webp" srcset="assets/img/wing-800.webp 800w, assets/img/wing.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Two storey guest wing seen from the lawn" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/family-connected.webp"><img src="assets/img/family-connected.webp" srcset="assets/img/family-connected-800.webp 800w, assets/img/family-connected.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Two connecting bedrooms seen through an open doorway" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/den-lounge.webp"><img src="assets/img/den-lounge.webp" srcset="assets/img/den-lounge-800.webp 800w, assets/img/den-lounge.webp 1501w" sizes="(max-width: 760px) 50vw, 33vw" width="1501" height="1048" alt="Two grey armchairs and a glass table against a slate wall" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="baths" data-full="assets/img/kitchenette.webp"><img src="assets/img/kitchenette.webp" srcset="assets/img/kitchenette-800.webp 800w, assets/img/kitchenette.webp 1536w" sizes="(max-width: 760px) 50vw, 33vw" width="1536" height="1024" alt="Kitchenette counter with refrigerator, microwave and sink" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/king-morning.webp"><img src="assets/img/king-morning.webp" srcset="assets/img/king-morning-800.webp 800w, assets/img/king-morning.webp 1536w" sizes="(max-width: 760px) 50vw, 33vw" width="1536" height="1024" alt="King bed in morning light with the door open to the car park" loading=lazy decoding="async"></button>
+        <button type="button" data-tags="rooms" data-full="assets/img/desk-lamp.webp"><img src="assets/img/desk-lamp.webp" srcset="assets/img/desk-lamp-800.webp 800w, assets/img/desk-lamp.webp 1448w" sizes="(max-width: 760px) 50vw, 33vw" width="1448" height="1086" alt="Desk with a brass lamp beside the vanity" loading=lazy decoding="async"></button>
+      </div>
+    </section>
+    <dialog class="viewer" aria-label="Photograph viewer" data-lenis-prevent>
+      <button class="viewer__close" type="button">Close</button>
+      <div class="viewer__img"></div>
+      <div class="viewer__bar"><p aria-live="polite"></p><div><button type="button" data-prev aria-label="Previous photograph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg></button><button type="button" data-next aria-label="Next photograph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div></div>
+    </dialog>
+    <section class="leave" id="book">
+      <div class="leave__stage">
+        <form class="leave__form" data-book-form>
+          <div class="leave__pitch"><h2>Ready to Experience Remington Inn?</h2><p>Explore our rooms, suites, amenities, and property, then make your next Little Rock stay comfortable and convenient.</p></div>
+          <p class="say">We arrive <input type="date" name="checkin" aria-label="Check-in date" required> and leave <span class="nb"><input type="date" name="checkout" aria-label="Check-out date" required>.</span> That’s <select name="adults" aria-label="Adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select> <span data-one="adults" data-s="adult" data-p="adults">adults</span> and <select name="children" aria-label="Children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select> <span data-one="children" data-s="child" data-p="children">children</span>.</p>
+          <div class="leave__act"><button class="btn">Check availability</button><a class="link" href="tel:+15018010188">+1 (501) 801-0188</a></div>
+          <ul class="promise"><li>Quick &amp; easy reservation in just a few clicks</li><li>Secure payment with instant confirmation</li><li>Best rates guaranteed for every booking</li><li>Dedicated support team available 24/7</li></ul>
+        </form>
+        <div class="leaf leaf--l" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>We can’t wait</span></div>
+        <div class="leaf leaf--r" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>to welcome you</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__grid">
+      <div><a href="index.html"><img src="assets/img/logo.webp" width="654" height="298" alt="Remington Inn &amp; Extended Stay, home" loading="lazy"></a>
+        <p>Comfortable stays, convenient amenities, and a welcoming atmosphere. Make yourself at home at Remington Inn &amp; Extended Stay.</p></div>
+      <div><h2>Explore</h2><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="rooms.html">Rooms &amp; Suites</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul></div>
+      <div><h2>Discover</h2><ul><li><a href="attractions.html">Local Attractions</a></li></ul>
+        <h2>Policies</h2><ul>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+      </ul></div>
+      <div><h2>Contact</h2><address>
+        <a href="https://maps.app.goo.gl/3tkic1zHXpQXLDLy9" target="_blank" rel="noopener">2401 W 65th Street, Little Rock, Arkansas 72209, USA</a>
+        <a href="tel:+15018010188">+1 (501) 801-0188</a>
+        <a href="mailto:info@remingtoninn.com">info@remingtoninn.com</a>
+      </address></div>
+    </div>
+    <p class="foot__end">© 2026 Remington Inn &amp; Extended Stay. All Rights Reserved.</p>
+  </footer>
+
+  <aside class="float" aria-label="Contact and booking">
+    <a href="tel:+15018010188" aria-label="Call the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><span aria-hidden="true">Call</span></a>
+    <a href="mailto:info@remingtoninn.com?subject=Booking%20enquiry" aria-label="Email the hotel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><span aria-hidden="true">Email</span></a>
+    <a class="float__book" data-book href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener" aria-label="Book now"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><span aria-hidden="true">Book now</span></a>
+  </aside>
+
+  <dialog class="ways" aria-labelledby="ways-title" data-lenis-prevent>
+    <button class="ways__close" type="button">Close</button>
+    <h2 id="ways-title">How would you like to book?</h2>
+    <p class="ways__stay" hidden></p>
+    <ul>
+      <li><a data-way="call" href="tel:+15018010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><strong>Call the hotel directly</strong><span>+1 (501) 801-0188, open 24 hours</span></a></li>
+      <li><a data-way="email" href="mailto:info@remingtoninn.com?subject=Booking%20enquiry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><strong>Enquire via email</strong><span>info@remingtoninn.com</span></a></li>
+      <li><a data-way="online" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><strong>Book via LetsBook</strong><span>Live availability, reserve online</span></a></li>
+    </ul>
+  </dialog>
+
+  <script src="assets/js/vendor/gsap.min.js" defer></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/vendor/lenis.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
