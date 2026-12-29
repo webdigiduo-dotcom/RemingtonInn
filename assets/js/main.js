@@ -67,7 +67,6 @@
   let lastY = scrollY;
   const onScroll = () => {
     const y = scrollY;
-    head.classList.toggle('is-solid', y > innerHeight * .7);
     if (Math.abs(y - lastY) > 6) {
       head.classList.toggle('is-away', y > lastY && y > 200 && !root.classList.contains('menu-open'));
       lastY = y;
@@ -106,7 +105,6 @@
       f.elements.checkin.min = today;
       f.elements.checkout.min = plus(stay.checkin, 1);
       Object.keys(stay).forEach(k => { f.elements[k].value = stay[k]; });
-      $$('[data-one]', f).forEach(w => { w.textContent = stay[w.dataset.one] === '1' ? w.dataset.s : w.dataset.p; });
     });
     $$('[data-book], [data-way=online]').forEach(a => { a.href = bookingUrl(); });
   };
@@ -223,16 +221,24 @@
   if (film && motion && !navigator.connection?.saveData) {
     const screens = $$('.arrival .leaf').map(l => { const c = document.createElement('canvas'); $('img', l).after(c); return c; });
     const pens = screens.map(c => c.getContext('2d', { alpha: false }));
-    let near = true, paused = false, last = -1;
+    let near = true, paused = false, last = -1, shade;
     const tall = matchMedia('(max-aspect-ratio: 4/5)');
-    const load = () => { film.src = tall.matches ? film.dataset.tall : film.dataset.wide; last = -1; play(); };
+    const load = () => { film.src = tall.matches ? film.dataset.tall : film.dataset.wide; last = -1; shade = null; play(); };
     const play = () => { near && !paused && !document.hidden ? film.play().catch(() => {}) : film.pause(); };
     const paint = () => {
       if (film.readyState < 2 || film.currentTime === last) return;
       last = film.currentTime;
       screens.forEach((c, i) => {
         if (c.width !== film.videoWidth) { c.width = film.videoWidth; c.height = film.videoHeight; }
-        pens[i].drawImage(film, 0, 0);
+        const pen = pens[i];
+        pen.drawImage(film, 0, 0);
+        // Shading is painted into the frame: as a separate layer its edge glints at the join
+        if (!shade) {
+          shade = pen.createLinearGradient(0, 0, 0, c.height);
+          [[0, .74], [.27, .1], [.5, .34], [1, .84]].forEach(([at, a]) => shade.addColorStop(at, `rgba(7, 27, 46, ${a})`));
+        }
+        pen.fillStyle = shade;
+        pen.fillRect(0, 0, c.width, c.height);
         c.classList.add('is-on');
       });
     };
@@ -275,22 +281,41 @@
     $('[data-next]', box)?.addEventListener('click', () => { s.go(s.at + 1, 1); auto.again(); });
   });
 
-  /* Outdoor photographs: a strip that moves on by itself, or by swipe and arrows */
-  const strip = $('.walk__stage');
-  if (strip) {
-    const items = [...$('.walk__track', strip).children];
+  /* Amenity tiles: the tiles and autoplay both drive one slider */
+  function showcase(box, pics, nav, buttons, what, ms, onChange) {
+    const s = slider(pics);
+    const go = (i, dir) => {
+      s.go(i, dir);
+      buttons.forEach((b, n) => n === s.at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+      onChange?.(s.at);
+    };
+    const auto = autoplay(pics, nav, what, () => go(s.at + 1, 1), ms);
+    buttons.forEach((b, n) => b.addEventListener('click', () => { go(n); auto.again(); }));
+    $('[data-prev]', nav)?.addEventListener('click', () => { go(s.at - 1, -1); auto.again(); });
+    $('[data-next]', nav)?.addEventListener('click', () => { go(s.at + 1, 1); auto.again(); });
+    return { go, auto };
+  }
+  const comfort = $('.comfort__grid');
+  if (comfort) showcase(comfort, $('.comfort__pics', comfort), $('.comfort__nav', comfort), $$('li button', comfort), 'amenities', 3800);
+
+  /* Strips (home rooms, outdoor photographs): move on by themselves, or by swipe and arrows */
+  function strip(box, nav, what, ms, opts) {
+    if (!box) return;
+    const items = [...box.firstElementChild.children];
     const step = dir => {
-      const max = strip.scrollWidth - strip.clientWidth, x = strip.scrollLeft, pad = items[0].offsetLeft;
+      const max = box.scrollWidth - box.clientWidth, x = box.scrollLeft, pad = items[0].offsetLeft;
       const stops = items.map(i => Math.min(i.offsetLeft - pad, max));
       let to = dir > 0 ? stops.find(s => s > x + 12) : stops.filter(s => s < x - 12).pop();
       if (to === undefined) to = dir > 0 ? 0 : max;
-      strip.scrollTo({ left: to, behavior: motion ? 'smooth' : 'auto' });
+      box.scrollTo({ left: to, behavior: motion ? 'smooth' : 'auto' });
     };
-    const auto = autoplay(strip, $('.walk__nav'), 'photos', () => step(1), 3600);
-    $('.walk__nav [data-prev]').addEventListener('click', () => { step(-1); auto.again(); });
-    $('.walk__nav [data-next]').addEventListener('click', () => { step(1); auto.again(); });
-    strip.addEventListener('scroll', () => auto.again(), { passive: true });
+    const auto = autoplay(box, nav, what, () => step(1), ms, opts);
+    $('[data-prev]', nav).addEventListener('click', () => { step(-1); auto.again(); });
+    $('[data-next]', nav).addEventListener('click', () => { step(1); auto.again(); });
+    box.addEventListener('scroll', () => auto.again(), { passive: true });
   }
+  strip($('.walk__stage'), $('.walk__nav'), 'photos', 3600);
+  strip($('.stays'), $('.stays__nav'), 'rooms', 2000, { hover: true });
 
   /* Filters (rooms, gallery) --------------------------------------------- */
   $$('.filters').forEach(bar => {
@@ -300,7 +325,6 @@
       if (!b) return;
       $$('button', bar).forEach(x => x.setAttribute('aria-pressed', x === b));
       items.forEach(it => { it.hidden = b.dataset.f !== 'all' && !it.dataset.tags.split(' ').includes(b.dataset.f); });
-      $('.rooms__grid')?.classList.toggle('is-filtered', b.dataset.f !== 'all');
       if (motion) {
         gsap.fromTo(items.filter(i => !i.hidden), { opacity: 0 }, { opacity: 1, duration: .7, clearProps: 'opacity' });
         ScrollTrigger.refresh();
@@ -412,12 +436,12 @@
     gsap.timeline({ defaults: { ease: 'power2.inOut', duration: .6 }, ...scrub('.leave', 'top top', 'bottom bottom') })
       .to('.leave .leaf--l', { xPercent: 0 }, .3)
       .to('.leave .leaf--r', { xPercent: 0 }, .3)
-      .to('.leave__form', { scale: .94, opacity: .4 }, .3)
+      .to('.leave__scene', { scale: .94, opacity: .4 }, .3)
       .to({}, { duration: .1 });
   }
 
   // Photographs open from the centre, once, like a pair of doors
-  $$('[data-doors], .door__pic').forEach(el => gsap.fromTo(el, { clipPath: 'inset(0% 42% 0% 42%)' }, {
+  $$('[data-doors]').forEach(el => gsap.fromTo(el, { clipPath: 'inset(0% 42% 0% 42%)' }, {
     clipPath: 'inset(0% 0% 0% 0%)', ease: 'power1.inOut', ...scrub(el, 'top 96%', 'top 38%')
   }));
   $$('[data-drift]').forEach(img => gsap.fromTo(img, { yPercent: -7 }, { yPercent: 7, ease: 'none', ...scrub(img.parentNode, 'top bottom', 'bottom top') }));
