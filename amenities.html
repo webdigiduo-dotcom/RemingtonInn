@@ -65,12 +65,21 @@
     </section>
     <section class="leave" id="book">
       <div class="leave__stage">
-        <form class="leave__form" data-book-form>
-          <div class="leave__pitch"><h2>Your Comfortable Stay Is Just a Click Away</h2><p>Enjoy comfortable accommodations, convenient hotel amenities, and a convenient Little Rock location, all designed to make your stay easier.</p></div>
-          <p class="say">We arrive <input type="date" name="checkin" aria-label="Check-in date" required> and leave <span class="nb"><input type="date" name="checkout" aria-label="Check-out date" required>.</span> That’s <select name="adults" aria-label="Adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select> <span data-one="adults" data-s="adult" data-p="adults">adults</span> and <select name="children" aria-label="Children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select> <span data-one="children" data-s="child" data-p="children">children</span>.</p>
-          <div class="leave__act"><button class="btn">Check availability</button><a class="link" href="tel:+15018010188">+1 (501) 801-0188</a></div>
-          <ul class="promise"><li>Quick &amp; easy reservation in just a few clicks</li><li>Secure payment with instant confirmation</li><li>Best rates guaranteed for every booking</li><li>Dedicated support team available 24/7</li></ul>
-        </form>
+        <div class="leave__scene">
+          <div class="leave__photo"><img src="assets/img/jacuzzi-tub.webp" srcset="assets/img/jacuzzi-tub-800.webp 800w, assets/img/jacuzzi-tub.webp 1448w" sizes="(max-width: 860px) 100vw, 50vw" width="1448" height="1086" alt="Corner jetted tub tiled in stone with rolled towels" loading=lazy decoding="async"></div>
+          <form class="leave__form" data-book-form>
+            <div class="leave__pitch"><h2>Your Comfortable Stay Is Just a Click Away</h2><p>Enjoy comfortable accommodations, convenient hotel amenities, and a convenient Little Rock location, all designed to make your stay easier.</p></div>
+            <div class="leave__fields">
+              <label>Check in<input type="date" name="checkin" required></label>
+              <label>Check out<input type="date" name="checkout" required></label>
+              <label>Adults<select name="adults"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+              <label>Children<select name="children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+              <button class="btn">Check availability</button>
+            </div>
+            <p class="leave__call">Prefer to talk? Call <a class="link" href="tel:+15018010188">+1 (501) 801-0188</a></p>
+            <ul class="promise"><li>Quick &amp; easy reservation in just a few clicks</li><li>Secure payment with instant confirmation</li><li>Best rates guaranteed for every booking</li><li>Dedicated support team available 24/7</li></ul>
+          </form>
+        </div>
         <div class="leaf leaf--l" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>We can’t wait</span></div>
         <div class="leaf leaf--r" aria-hidden="true"><img src="assets/img/front-view.webp" srcset="assets/img/front-view-800.webp 800w, assets/img/front-view.webp 1600w" sizes="200vw" width="1600" height="903" alt="" loading=lazy decoding="async"><span>to welcome you</span></div>
       </div>
