@@ -110,11 +110,11 @@
   };
   forms.forEach(f => {
     f.addEventListener('change', e => { chosen = true; stay[e.target.name] = e.target.value; syncStay(); });
-    f.addEventListener('submit', e => { e.preventDefault(); chosen = true; syncStay(); openWays(); });
+    f.addEventListener('submit', e => { e.preventDefault(); chosen = true; syncStay(); window.open(bookingUrl(), '_blank', 'noopener'); });
   });
   syncStay();
 
-  /* Every booking button leads to the same three choices */
+  /* Booking buttons open the same three choices; data-book="direct" goes straight to the booking engine */
   const ways = $('.ways');
   const nice = s => new Date(s + 'T12:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
   const guests = () => `${stay.adults} ${stay.adults === '1' ? 'adult' : 'adults'}${stay.children === '0' ? '' : `, ${stay.children} ${stay.children === '1' ? 'child' : 'children'}`}`;
@@ -143,7 +143,7 @@
   };
   document.addEventListener('click', e => {
     const a = e.target.closest('[data-book]');
-    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    if (!a || a.dataset.book === 'direct' || e.metaKey || e.ctrlKey || e.shiftKey) return;
     e.preventDefault();
     openWays(a.dataset.room);
   });
@@ -160,6 +160,37 @@
   addEventListener('scroll', hang, { passive: true });
   addEventListener('resize', hang);
   hang();
+
+  /* Colour themes: values live in style.css; the choice is kept for the next visit
+     and applied early by the small script in each page's <head> */
+  const THEMES = [
+    ['navy', 'Navy and brick', '#0b2740', '#e5a53f', '#96402d'],
+    ['teal', 'River teal', '#0f3a3d', '#e0b04c', '#a2452c'],
+    ['pine', 'Arkansas pine', '#1f3527', '#d9a441', '#8a4a24'],
+    ['burgundy', 'Warm burgundy', '#43141f', '#dba550', '#8c2f39'],
+    ['charcoal', 'Modern charcoal', '#24282c', '#d8a24a', '#a34a28']
+  ];
+  float.insertAdjacentHTML('beforeend', `<button type="button" aria-label="Color theme" aria-expanded="false" aria-controls="tones"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.500c3.200 3.700 5.500 6.600 5.500 10a5.500 5.500 0 0 1-11 0c0-3.400 2.300-6.300 5.500-10z"/><path d="M12 16.500a3 3 0 0 0 3-3"/></svg><span aria-hidden="true">Colors</span></button>
+    <div class="tones" id="tones" role="group" aria-label="Color theme" hidden><p>Color theme</p>${THEMES.map(([id, name, a, b, c]) => `<button type="button" data-tone="${id}"><i style="background:linear-gradient(90deg, ${a} 50%, ${b} 50% 75%, ${c} 75%)" aria-hidden="true"></i>${name}</button>`).join('')}</div>`);
+  const tonesBtn = $(':scope > button', float), tones = $('.tones', float);
+  const showTones = on => { tones.hidden = !on; tonesBtn.setAttribute('aria-expanded', on); };
+  const setTheme = id => {
+    if (!THEMES.some(t => t[0] === id)) id = 'navy';
+    root.dataset.theme = id;
+    $$('[data-tone]', tones).forEach(b => b.setAttribute('aria-pressed', b.dataset.tone === id));
+    $('meta[name=theme-color]').content = THEMES.find(t => t[0] === id)[2];
+    dispatchEvent(new Event('themechange'));
+  };
+  setTheme(root.dataset.theme);
+  tonesBtn.addEventListener('click', () => showTones(tones.hidden));
+  tones.addEventListener('click', e => {
+    const b = e.target.closest('[data-tone]');
+    if (!b) return;
+    setTheme(b.dataset.tone);
+    try { localStorage.setItem('theme', b.dataset.tone); } catch (err) {}
+  });
+  document.addEventListener('click', e => { if (!float.contains(e.target)) showTones(false); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !tones.hidden) { showTones(false); tonesBtn.focus(); } });
 
   /* Sliding pictures: the next one rolls across like a barn door ---------- */
   function slider(box) {
@@ -234,8 +265,9 @@
         pen.drawImage(film, 0, 0);
         // Shading is painted into the frame: as a separate layer its edge glints at the join
         if (!shade) {
+          const tone = getComputedStyle(root).getPropertyValue('--shade');
           shade = pen.createLinearGradient(0, 0, 0, c.height);
-          [[0, .74], [.27, .1], [.5, .34], [1, .84]].forEach(([at, a]) => shade.addColorStop(at, `rgba(7, 27, 46, ${a})`));
+          [[0, .74], [.27, .1], [.5, .34], [1, .84]].forEach(([at, a]) => shade.addColorStop(at, `rgba(${tone}, ${a})`));
         }
         pen.fillStyle = shade;
         pen.fillRect(0, 0, c.width, c.height);
@@ -246,6 +278,7 @@
     const start = () => setTimeout(load, 300);
     document.readyState === 'complete' ? start() : addEventListener('load', start);
     tall.addEventListener('change', load);
+    addEventListener('themechange', () => { shade = null; last = -1; });
     document.addEventListener('visibilitychange', play);
     // The doors are fully open after about two screens of scrolling
     addEventListener('scroll', () => { const n = scrollY < innerHeight * 1.7; if (n !== near) { near = n; play(); } }, { passive: true });
