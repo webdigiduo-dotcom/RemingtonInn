@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0b2740">
   <link rel="icon" href="assets/img/favicon.png">
   <link rel="preload" href="assets/fonts/ysabeau-office.woff2" as="font" type="font/woff2" crossorigin>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'navy'; } catch (e) {}</script>
   <link rel="stylesheet" href="assets/css/style.css">
   <script>
     // Motion is switched on only when the visitor allows it; "still" is the static layout.
@@ -123,9 +124,9 @@
     <h2 id="ways-title">How would you like to book?</h2>
     <p class="ways__stay" hidden></p>
     <ul>
+      <li><a data-way="online" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><strong>Book via LetsBook</strong><span>Live availability, reserve online</span></a></li>
       <li><a data-way="call" href="tel:+15018010188"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><strong>Call the hotel directly</strong><span>+1 (501) 801-0188, open 24 hours</span></a></li>
       <li><a data-way="email" href="mailto:info@remingtoninn.com?subject=Booking%20enquiry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.500h18v13H3z"/><path d="m3.500 6 8.500 7 8.500-7"/></svg><strong>Enquire via email</strong><span>info@remingtoninn.com</span></a></li>
-      <li><a data-way="online" href="https://letsbook.me/booking/remingtoninnextendedstay" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.500h16v15H4zM4 10h16M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg><strong>Book via LetsBook</strong><span>Live availability, reserve online</span></a></li>
     </ul>
   </dialog>
 
